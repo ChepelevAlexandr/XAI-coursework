@@ -1,0 +1,88 @@
+{
+  "sources": [
+    {
+      "uci_id": 350,
+      "doi": "10.24432/C55S3H",
+      "license": "CC-BY-4.0",
+      "url": "https://archive.ics.uci.edu/static/public/350/default+of+credit+card+clients.zip",
+      "archive": {
+        "path": "default+of+credit+card+clients.zip",
+        "bytes": 5539494,
+        "sha256": "56c885f84457f6680f8438f02bfcdac9579323d8a94465ee5f26e32baa727602"
+      },
+      "tables": [
+        {
+          "path": "default of credit card clients.xls",
+          "bytes": 5539328,
+          "sha256": "30c6be3abd8dcfd3e6096c828bad8c2f011238620f5369220bd60cfc82700933",
+          "rows": 30000,
+          "columns": 25
+        }
+      ],
+      "split_sha256": "c2437ffa8966962f93bc870a931cfe3a38c27004879a25fbef409dcd56b4c446"
+    },
+    {
+      "uci_id": 159,
+      "doi": "10.24432/C52C8B",
+      "license": "CC-BY-4.0",
+      "url": "https://archive.ics.uci.edu/static/public/159/magic+gamma+telescope.zip",
+      "archive": {
+        "path": "magic+gamma+telescope.zip",
+        "bytes": 646639,
+        "sha256": "252e0a78333c108d0ea54537b61154aa781e95a15675e65ddf9b76993617191d"
+      },
+      "tables": [
+        {
+          "path": "magic04.data",
+          "bytes": 1477391,
+          "sha256": "e9314b7ebd4b4b59a3b3d65f7316663963777b16a46786877651dbbaa640b36a",
+          "rows": 19020,
+          "columns": 11
+        }
+      ],
+      "split_sha256": "719701460cacdaba31f4c1ec61c392025ab16c2dc27f219dabea5bac64fcbc74"
+    },
+    {
+      "uci_id": 94,
+      "doi": "10.24432/C53G6X",
+      "license": "CC-BY-4.0",
+      "url": "https://archive.ics.uci.edu/static/public/94/spambase.zip",
+      "archive": {
+        "path": "spambase.zip",
+        "bytes": 125537,
+        "sha256": "813ac1df8effac70463c09c9c4b11e8803eefcab54771af66150852bcdcd1636"
+      },
+      "tables": [
+        {
+          "path": "spambase.data",
+          "bytes": 702942,
+          "sha256": "b1ef93de71f97714d3d7d4f58fc9f718da7bbc8ac8a150eff2778616a8097b12",
+          "rows": 4601,
+          "columns": 58
+        }
+      ],
+      "split_sha256": "c66be6db385e79fb00be2c148a409cfcccb2cc00885ec8ec315e2122d428abdf"
+    },
+    {
+      "uci_id": 327,
+      "doi": "10.24432/C51W2X",
+      "license": "CC-BY-4.0",
+      "url": "https://archive.ics.uci.edu/static/public/327/phishing+websites.zip",
+      "archive": {
+        "path": "phishing+websites.zip",
+        "bytes": 1011184,
+        "sha256": "514f582cb44cba17251baf1d59f64cddff16efa2b644d091ce8d2a1e8d492940"
+      },
+      "tables": [
+        {
+          "path": "Training Dataset.arff",
+          "bytes": 800920,
+          "sha256": "3bcf93b1612306537ee2737751f1bac185b2a77886ab376644c3bf0c7f7cb3e6",
+          "rows": 11055,
+          "columns": 31
+        }
+      ],
+      "split_sha256": "54edc7a1f2767fccc472c7a4e352259bc827afdd920622510afd75ce6d32a707"
+    }
+  ]
+}

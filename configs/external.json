@@ -1,0 +1,24 @@
+{
+  "phase": "external",
+  "datasets": [
+    350,
+    159,
+    94,
+    327
+  ],
+  "models": [
+    "tree",
+    "linear"
+  ],
+  "seed": 20261219,
+  "sampling_seed": 190122,
+  "n": 200,
+  "window": 512,
+  "fit": 200,
+  "cutoff": 399,
+  "weights": [
+    2,
+    4,
+    8
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "sources": [
+    {
+      "uci_id": 2,
+      "doi": "10.24432/C5XW20",
+      "license": "CC-BY-4.0",
+      "url": "https://archive.ics.uci.edu/static/public/2/adult.zip",
+      "archive": {
+        "path": "adult.zip",
+        "bytes": 620237,
+        "sha256": "7537312dd56c2b98035880805ce99e68183a30ee468aa5329d6df0fbb3cc21bb"
+      },
+      "tables": [
+        {
+          "path": "adult.data",
+          "bytes": 3974305,
+          "sha256": "5b00264637dbfec36bdeaab5676b0b309ff9eb788d63554ca0a249491c86603d",
+          "rows": 32561,
+          "columns": 15
+        },
+        {
+          "path": "adult.test",
+          "bytes": 2003153,
+          "sha256": "a2a9044bc167a35b2361efbabec64e89d69ce82d9790d2980119aac5fd7e9c05",
+          "rows": 16281,
+          "columns": 15
+        }
+      ]
+    },
+    {
+      "uci_id": 222,
+      "doi": "10.24432/C5K306",
+      "license": "CC-BY-4.0",
+      "url": "https://archive.ics.uci.edu/static/public/222/bank+marketing.zip",
+      "archive": {
+        "path": "bank+marketing.zip",
+        "bytes": 1023843,
+        "sha256": "e0bf5f5de5b846e2f18e9d90606637267d46dfa260e0f17bb12e605db5efbeb4"
+      },
+      "nested": {
+        "path": "bank-additional.zip",
+        "bytes": 444572,
+        "sha256": "a607b5edab6c6c75ce09c39142a77702c38123bd5aa7ae89a63503bbe17d65cd"
+      },
+      "tables": [
+        {
+          "path": "bank-additional/bank-additional-full.csv",
+          "bytes": 5834924,
+          "sha256": "74adfc578bf77a7ff4bb1ba4a9f8709d9e3c6907342959c2c8416847e0afb4d8",
+          "rows": 41188,
+          "columns": 21
+        }
+      ]
+    },
+    {
+      "uci_id": 372,
+      "doi": "10.24432/C5DK6R",
+      "license": "CC-BY-4.0",
+      "url": "https://archive.ics.uci.edu/static/public/372/htru2.zip",
+      "archive": {
+        "path": "htru2.zip",
+        "bytes": 1563015,
+        "sha256": "ba442c076dd22a8952700f26e38499fc1806037dcf7bea0e125e6bfba393f379"
+      },
+      "tables": [
+        {
+          "path": "HTRU_2.csv",
+          "bytes": 1730114,
+          "sha256": "b13b4d8929e96ecd196e464c1c8a454c3ac2ffa631015f6388957531a9923f59",
+          "rows": 17898,
+          "columns": 9
+        }
+      ]
+    },
+    {
+      "uci_id": 468,
+      "doi": "10.24432/C5F88Q",
+      "license": "CC-BY-4.0",
+      "url": "https://archive.ics.uci.edu/static/public/468/online+shoppers+purchasing+intention+dataset.zip",
+      "archive": {
+        "path": "online+shoppers+purchasing+intention+dataset.zip",
+        "bytes": 1072219,
+        "sha256": "2972e6184d3ad7beaaa831d9fc2b059dc3ee29df69d1ec593c466a5cd8485d14"
+      },
+      "tables": [
+        {
+          "path": "online_shoppers_intention.csv",
+          "bytes": 1072063,
+          "sha256": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9",
+          "rows": 12330,
+          "columns": 18
+        }
+      ]
+    }
+  ]
+}
